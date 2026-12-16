@@ -1,0 +1,10 @@
+/* Keep the shared preferences control with Trukai’s existing footer links. */
+#footer-outer .sr-footer-preferences { margin-top: 8px; text-align: right; }
+#footer-outer .sr-footer-preferences button {
+  appearance: none; background: transparent; border: 0; color: #fff;
+  padding: 9px 0; cursor: pointer; font: inherit; font-size: 14px;
+  text-decoration: underline; text-underline-offset: 3px;
+}
+#footer-outer .sr-footer-preferences button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 767px) { #footer-outer .sr-footer-preferences { text-align: center; } }
+@media print { .sr-footer-preferences { display: none; } }
