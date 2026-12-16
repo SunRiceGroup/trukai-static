@@ -1,6 +1,6 @@
 (function($){
 	"use strict";
-	jQuery(document).on('ready', function () {
+	jQuery(function () {
 
         // Header Sticky
 		$(window).on('scroll',function() {
@@ -24,7 +24,8 @@
         
         // Mean Menu
 		jQuery('.mean-menu').meanmenu({
-			meanScreenWidth: "991"
+			meanScreenWidth: "991",
+			meanMenuOpen: "<span></span><span></span><span></span>"
         });
 
         // Button Hover JS

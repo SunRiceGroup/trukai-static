@@ -1,0 +1,26 @@
+# Publish only the exported website in this repository.
+/*
+!/404.html
+!/_external/
+!/_local/
+!/about/
+!/agribusiness/
+!/assets/
+!/campaigns/
+!/career/
+!/contact/
+!/faqs/
+!/images/
+!/index.html
+!/index.php/
+!/news/
+!/privacy-policy/
+!/products/
+!/quality-seeds/
+!/sales-centers/
+!/search/
+!/terms-conditions/
+!/truinspiration/
+!/uploads/
+.DS_Store
+._*
